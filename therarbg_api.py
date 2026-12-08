@@ -26,8 +26,6 @@ class therarbg_api(object):
     # The key should be of the form 'trb_...'
     RARBG_API_KEY = 'YOUR_therarbg_API_KEY'
 
-    RARBG_API_KEY = 'trb_74553ced4113fcf71e86bbeb690d5f67' # delete before publishing
-
     def download_torrent(self, info):
         print(download_file(info))
 
